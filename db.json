@@ -1,0 +1,65 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Biskuit Coklat",
+      "image": "https://placehold.co/200x200/orange/white?text=Biskuit",
+      "price": 5000,
+      "stock": 9
+    },
+    {
+      "id": "2",
+      "name": "Minuman Soda",
+      "image": "https://placehold.co/200x200/red/white?text=Soda",
+      "price": 10000,
+      "stock": 5
+    },
+    {
+      "id": "3",
+      "name": "Keripik Kentang",
+      "image": "https://placehold.co/200x200/yellow/black?text=Keripik",
+      "price": 15000,
+      "stock": 6
+    },
+    {
+      "id": "4",
+      "name": "Air Mineral",
+      "image": "https://placehold.co/200x200/blue/white?text=Air",
+      "price": 2000,
+      "stock": 20
+    },
+    {
+      "name": "Kopi Hitam update",
+      "price": 3000,
+      "stock": 50,
+      "image": "https://placehold.co/200/black/white?text=Kopi",
+      "id": "4005"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "6223",
+      "productName": "Biskuit Coklat",
+      "price": 5000,
+      "date": "2026-01-01T05:10:52.106Z"
+    },
+    {
+      "id": "3a40",
+      "productName": "Coklat Batang",
+      "price": 20000,
+      "date": "2026-01-01T05:12:40.095Z"
+    },
+    {
+      "id": "7db9",
+      "productName": "Keripik Kentang",
+      "price": 15000,
+      "date": "2026-01-01T05:17:21.040Z"
+    },
+    {
+      "id": "9dc3",
+      "productName": "Keripik Kentang",
+      "price": 15000,
+      "date": "2026-01-01T05:17:39.259Z"
+    }
+  ]
+}
